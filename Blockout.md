@@ -10,6 +10,6 @@ Everything underneath this map that is greyish color was the main priority when 
 
 This is what you see now that this version of the map has been made as of 11/21/2024
 
-#Link
+# Link
 
 Check out this link to a video, or if you found this video and clicked on the link to the GitHub then welcome <3. Essentially I went through my level so far in what I call Version One, and I will explain what I want to do in each area in the level when the level is finalized. 
