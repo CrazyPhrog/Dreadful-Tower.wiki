@@ -1,6 +1,7 @@
 <p align="center"><img src="https://github.com/CrazyPhrog/Dreadful-Tower/blob/main/Images/image%20(37).png"></p>
 
 == Your Prison ==
+
 Narrative
 A Location where you begin, and it seems like you just showed up out of somewhere, but immediately you realize you are going to be possibly executed. Still, luckily you wielded protection, a shotgun. Despite being in a cell, it was open as if you were meant to leave and search around.
 
