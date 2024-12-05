@@ -1,0 +1,1 @@
+I will be going over some entities and elements I added to make the level more interesting.
