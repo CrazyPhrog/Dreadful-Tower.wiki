@@ -8,4 +8,12 @@ The process of creating this part of the level is to improve my level designing,
 
 <p align="center"><img src="https://github.com/CrazyPhrog/Dreadful-Tower/blob/main/Images/Screenshot%202024-12-05%20000245.png"></p>
 
-The sewer section is a place all about rewarding exploration as well as giving ways for players to go recover ammo with enemies to fight, coil and rocket ammo to defeat the big threat that is the only way to leave the sewer. Then lastly, the fishes that are like secret enemies to kill as well as a key around these sewers to look around. This is an area that is easy to explore but filled with stuff for the players to entertain themselves with. 
+The sewer section is all about rewarding exploration and giving players ways to recover ammo from enemies to fight, coil and rocket ammo to defeat the big threat that is the only way to leave the sewer. Lastly, there are fish that are like secret enemies to kill and a key around these sewers to look around. This area is easy to explore but filled with stuff for the players to entertain themselves. 
+
+**== Updates ==**
+Since this version, I have been implementing changes I believe were necessary when I had players test it out, as well as adding stuff that was needed to finalize the level. The main problem was the amount of enemies was too much but I was able to reduce enemies so it became a little less annoying, as well as more health items around the map, enough to heal when a player is too low health but not too much so that there was extras just laying around. 
+
+Most Changes are just Lighting or Literally adding new Areas, or revamping Old Areas.
+<p align="center"><img src="https://github.com/CrazyPhrog/Dreadful-Tower/blob/main/Images/Screenshot%202024-12-08%20044238%20(1).png"></p>
+
+
