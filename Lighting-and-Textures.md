@@ -1,1 +1,9 @@
-d
+When I developed the level, the textures were added in right away as soon as I finished developing the first half of the level (Everything before the sewer section). This meant that I didn't have footage other then the very first build before all the textures and the rest of the map has been made. So lighting as well as adding entities such as doors opening, messages, and a key that opens a secret room are all the final additions, not including the ending. I wanted to use all sorts of lights, especially ones that flickered for the appearance of abandoned and secluded in the sewer area. Which is this picture down here
+
+<p align="center"><img src="https://github.com/CrazyPhrog/Dreadful-Tower/blob/main/Images/Screenshot%202024-12-08%20044238%20(4).png"></p>
+
+The lights flicker a lot in the positions where the enemies are and it is pretty intense because you probably wouldn't even see them until the lights flicker on and off and then the shooting begins because you go in wondering what's in there. In this part, this is right after you defeat the men at the entrance to the sewer which has heals in them and ammo for a powerful gun. The area looks like it's flooding and the flickering shows this place is not supposed to be populated and abandoned, along with evil fishes you can't see but know of because of dialogue wondering about them.
+
+<p align="center"><img src="https://github.com/CrazyPhrog/Dreadful-Tower/blob/main/Images/Screenshot%202024-12-08%20044238%20(5).png"></p>
+
+How do you know when you've struck gold and found an area completely different from the rest of the map? This is exactly how, the water doesn't harm you like the liquid in the sewers, the transition from the rocky cavern to a shiny bright area with a bunch of rocket ammo and a grenade launcher. This area needs to be unlocked with a silver key which is later around the sewer levels, this area is supposed to be a total opposite to the rest of the map, which makes sense since the Dreadful Tower is in Hell!
